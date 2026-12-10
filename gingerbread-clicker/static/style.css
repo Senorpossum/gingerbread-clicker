@@ -1,35 +1,13 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-
 body {
-    font-family: Garamond, sans-serif;
+    font-family: sans-serif;
     text-align: center;
-    background-image: url("/static/images/Christmas Fireplace with Candles and Golden Tree _ Wallpaper Engine.png");
+    background-image: url("https://uk-prod.asyncgw.teams.microsoft.com/v1/747bcc9f-1927-4e3c-91af-5c2f6f81a539/objects/0-suk-d4-230169e9b3887ebf7b2bc492e0db3ed5/views/imgpsh_fullsize");
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
     color: #fff8ea;
     min-height: 100vh;
     margin: 0;
-}
-
-.bar {
-    background-color: rgba(0,0,0,0.8);
-    padding: 20px;
-}
-
-h1 {
-    font-size: 60px;
-    letter-spacing: 0.2rem;
-    padding 20px 0;
-}
-
-p {
-    font-size: 30px;
 }
 
 #elf-background {
@@ -53,9 +31,8 @@ p {
     justify-content: center;
     align-items: center;
     gap: 40px;
-    margin: 0 300px;
+    margin-top: 40px;
     flex-wrap: wrap;
-    background-color: rgba(0,0,0,0.8);
 }
 
 .ginger-btn {
@@ -89,7 +66,6 @@ p {
   padding: 18px 30px;
   font-size: 1.25rem;
   font-weight: 700;
-  font-family: Garamond, sans-serif;
   cursor: pointer;
   box-shadow: 0 6px 0 #7a0c15, 0 12px 20px rgba(0, 0, 0, 0.25);
   transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
@@ -119,13 +95,32 @@ p {
 .shop p {
   font-size: 1.1rem;
   font-weight: 600;
-  font-family: Garamond;
   color: #00813B;
   margin-top: 14px;
 }
 
-.elves {
-    font-family: Garamond;
-    padding: 40px 0;
+label, input {
+    display: block;
+    margin-bottom: 10px;
+}
 
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #2a7ae2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.message {
+    background-color: #fff3cd;
+    padding: 8px;
+    border-radius: 4px;
 }
