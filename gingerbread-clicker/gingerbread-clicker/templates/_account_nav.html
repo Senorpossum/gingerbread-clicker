@@ -1,0 +1,15 @@
+<nav class="account-nav" aria-label="Account">
+   {% if request.endpoint != "home" %}
+   <a href="{{ url_for('home') }}">Back to game</a>
+   {% endif %}
+   {% if session.get("username") %}
+   <span class="account-name">Logged in as {{ session["username"] }}</span>
+   <form action="{{ url_for('accounts.logout') }}" method="post">
+      <input type="hidden" name="form_token" value="{{ account_form_token() }}">
+      <button type="submit">Log out</button>
+   </form>
+   {% else %}
+   <a href="{{ url_for('accounts.login') }}">Log in</a>
+   <a href="{{ url_for('accounts.register') }}">Register</a>
+   {% endif %}
+</nav>
