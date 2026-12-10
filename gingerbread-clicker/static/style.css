@@ -1,0 +1,100 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-image: url("https://uk-prod.asyncgw.teams.microsoft.com/v1/747bcc9f-1927-4e3c-91af-5c2f6f81a539/objects/0-suk-d4-230169e9b3887ebf7b2bc492e0db3ed5/views/imgpsh_fullsize");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #fff8ea;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#elf-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.spawned-elf {
+    position: absolute;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    opacity: 0.92;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.ginger-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.08s;
+}
+.ginger-btn:active {
+    transform: scale(0.9);
+}
+
+.ginger-btn img {
+    width: auto;
+    height: auto;
+    pointer-events: none;
+}
+
+.shop {
+  text-align: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#buy-elf {
+  background: linear-gradient(180deg, #e63946 0%, #b51724 100%);
+  color: #fffdf7;
+  border: 3px solid #ffd166;
+  outline: 2px dashed #ffffff;
+  outline-offset: -6px;
+  border-radius: 14px;
+  padding: 18px 30px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #7a0c15, 0 12px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+#buy-elf:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 0 #7a0c15, 0 14px 24px rgba(255, 209, 102, 0.35);
+}
+
+#buy-elf:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #7a0c15, 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#buy-elf:disabled {
+  background: #6c757d;
+  border-color: #adb5bd;
+  outline-color: #dee2e6;
+  box-shadow: 0 4px 0 #495057;
+  cursor: not-allowed;
+  filter: none;
+  transform: none;
+}
+
+.shop p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #00813B;
+  margin-top: 14px;
+}
